@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment files
+.env
+.env.local
+server/.env
+client/.env
+
+# Build outputs
+dist/
+.dist/
+client/dist/
+
+# Uploads except .gitkeep
+uploads/*
+server/uploads/*
+!uploads/.gitkeep
+!server/uploads/.gitkeep
+
+# Logs and system
+*.log
+.DS_Store
+Thumbs.db
